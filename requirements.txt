@@ -1,0 +1,11 @@
+langdetect
+pillow
+tika        # needs Java
+transformers
+easyocr
+nicegui
+pymupdf
+pydantic>=2
+langdetect
+ollama
+requests
