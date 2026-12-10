@@ -27,14 +27,13 @@ Demo for reading legacy and native multilingual codebooks and extracting structu
 
 ```bash
 git clone <repository-url>
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+
 pip install -r requirements.txt
 
 ollama pull glm-ocr              # OCR
 ollama pull deepseek-ocr         # OCR (alternative)
-ollama pull qwen3-vl:8b-instruct # vision fallback
-ollama pull qwen2.5:7b           # metadata LLM (any instruction model works)
+ollama pull qwen3-vl:8b          # vision fallback
+ollama pull qwen2.5:7b           # metadata LLM ( or any suitable model)
 ```
 
 ## Run
@@ -53,8 +52,7 @@ All processing is local; no cloud API is called. Uploaded files are stored in th
 ## What to expect next:
 
 - DOCX and TXT ingestion
-- Validation: cross-page stitching, evaluation on an annotated gold set
-- Structural index (rule-based parsing of questions, variables and categories)
+- Validation:
 - Docker image
 
 ## License, citation, contact:
