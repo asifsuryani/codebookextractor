@@ -3,7 +3,7 @@
 Demo for reading legacy and native multilingual codebooks and extracting structured metadata with local models.
 
 # Workflow
-1. **Document Profile** each PDF: page count, SHA-256, PDF metadata, per-page text statistics, Apache Tika character counts, per-page language detection.
+1. **Document Profile** each PDF: page count, SHA-256, PDF metadata, per-page text statistics, Apache Tika character counts and language detection.
 2. **Routes each page** to native text, OCR or vision, using several signals with a stated reason for every decision. Reviewers can override a route.
 3. **Reads the pages** with PyMuPDF (native), an OCR engine, or a vision model.
 4. **Checks reading quality** (broken characters, unexpected language, loops, truncated output) and queues failing pages for review.
